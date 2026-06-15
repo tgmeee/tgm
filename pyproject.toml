@@ -1,0 +1,9 @@
+[project]
+name = "swarm-book-recommender-large"
+version = "2.0.0"
+description = "Swarm-style multi-agent hybrid book recommender with a large Book-Crossing compatible dataset"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

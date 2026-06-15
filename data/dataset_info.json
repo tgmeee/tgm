@@ -1,0 +1,17 @@
+{
+  "name": "BX-style large book recommendation demo dataset",
+  "description": "A deterministic large-scale course-project dataset with Book-Crossing compatible schema; the project also provides scripts/prepare_bookcrossing.py for converting the public Book-Crossing CSV dump.",
+  "num_users": 800,
+  "num_books": 2400,
+  "num_reviews": 72000,
+  "num_eval_cases": 100,
+  "schema": {
+    "books": "books.json",
+    "users": "users.json",
+    "reviews": "reviews.csv",
+    "eval": "eval_cases.json"
+  },
+  "public_dataset_target": "Book-Crossing dataset: 278,858 users, 271,379 books, 1,149,780 ratings according to GroupLens.",
+  "generated_at": "2026-06-15",
+  "seed": 20260615
+}

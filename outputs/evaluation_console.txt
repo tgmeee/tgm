@@ -1,0 +1,8 @@
+{
+  "k": 10,
+  "num_cases": 100,
+  "precision_at_k": 0.091,
+  "recall_at_k": 0.0758,
+  "ndcg_at_k": 0.0945,
+  "hit_rate_at_k": 0.6
+}

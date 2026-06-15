@@ -1,0 +1,710 @@
+{
+  "k": 10,
+  "num_cases": 100,
+  "precision_at_k": 0.091,
+  "recall_at_k": 0.0758,
+  "ndcg_at_k": 0.0945,
+  "hit_rate_at_k": 0.6,
+  "rows": [
+    {
+      "user_id": "U0472",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0441",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.22009176629808017,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0317",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0406",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.08514311764162098,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0215",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.15139734109601002,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0313",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.13305201013572898,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0567",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.13886244387355454,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0676",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.28371255449703187,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0151",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.2082936658103318,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0595",
+      "precision": 0.3,
+      "recall": 0.25,
+      "ndcg": 0.3436966913921454,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0221",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0294",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0071",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0324",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0396",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0307",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.11004588314904008,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0298",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0656",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.1610425878239398,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0791",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0619",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0662",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0720",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.07336392209936005,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0096",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.06943122193677727,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0046",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.2051166673279436,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0205",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0339",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.2934556883974402,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0114",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0702",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0682",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.06625422345438903,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0382",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.08514311764162098,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0073",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0378",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.06362078819895171,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0580",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.06943122193677727,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0719",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.12987501165334076,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0196",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.06943122193677727,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0784",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.15457433957839825,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0776",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0335",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.22009176629808017,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0074",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.13698471029831175,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0379",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0735",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0374",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.06362078819895171,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0726",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0575",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0051",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.13886244387355454,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0348",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0751",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0774",
+      "precision": 0.3,
+      "recall": 0.25,
+      "ndcg": 0.36211082347570717,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0184",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0164",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0554",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0453",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0228",
+      "precision": 0.3,
+      "recall": 0.25,
+      "ndcg": 0.22119341301481266,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0131",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.2051166673279436,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0574",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.17947710508581735,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0395",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0112",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0303",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.2051166673279436,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0598",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.12987501165334076,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0218",
+      "precision": 0.3,
+      "recall": 0.25,
+      "ndcg": 0.37185395737611554,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0129",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0744",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0591",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.1681522864689108,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0495",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.13886244387355454,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0101",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0258",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0456",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.19518900079066107,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0137",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0312",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.07336392209936005,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0488",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0593",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.30523488393970116,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0360",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0417",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0052",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.22009176629808017,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0447",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.08514311764162098,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0489",
+      "precision": 0.3,
+      "recall": 0.25,
+      "ndcg": 0.21408371436984167,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0155",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0245",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.2984900352767555,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0109",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0738",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.08514311764162098,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0264",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0545",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0737",
+      "precision": 0.3,
+      "recall": 0.25,
+      "ndcg": 0.2906246349515899,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0464",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.15176219107803537,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0177",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0704",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.11004588314904008,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0256",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0320",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0124",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0494",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.22009176629808017,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0412",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0219",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0189",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.22009176629808017,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0069",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.06362078819895171,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0570",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.09478836436955078,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0422",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0126",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.07336392209936005,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0672",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.11004588314904008,
+      "hit": 1.0
+    },
+    {
+      "user_id": "U0341",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "hit": 0.0
+    },
+    {
+      "user_id": "U0532",
+      "precision": 0.1,
+      "recall": 0.08333333333333333,
+      "ndcg": 0.22009176629808017,
+      "hit": 1.0
+    }
+  ]
+}

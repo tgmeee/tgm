@@ -1,0 +1,80 @@
+{
+  "user_id": "U0001",
+  "query": "recommend advanced artificial intelligence and machine learning books",
+  "intent": {
+    "raw_query": "recommend advanced artificial intelligence and machine learning books",
+    "intent": "book_recommendation",
+    "keywords": [
+      "advanced",
+      "artificial",
+      "deep",
+      "expert",
+      "intelligence",
+      "learning",
+      "machine",
+      "professional"
+    ],
+    "categories": [
+      "data_science"
+    ],
+    "difficulty": "advanced",
+    "need_path": false
+  },
+  "recommendations": [
+    {
+      "book_id": "B00463",
+      "title": "Deep Learning Machine Learning Methods Vol.76",
+      "score": 0.7475,
+      "content_score": 0.725,
+      "collaborative_score": 1.0,
+      "profile_score": 0.125,
+      "difficulty_score": 1.0,
+      "popularity_score": 0.6955,
+      "diversity_penalty": 0.0,
+      "difficulty": "advanced",
+      "categories": [
+        "data_science",
+        "psychology"
+      ],
+      "reasons": [
+        "内容主题与查询关键词相似",
+        "协同过滤发现相似用户/相似图书偏好",
+        "与用户画像兴趣标签匹配",
+        "难度与用户当前水平接近",
+        "评分和评论热度较高",
+        "所属主题：data_science，平均评分 3.77，评论数 40"
+      ]
+    },
+    {
+      "book_id": "B02154",
+      "title": "Deep Learning Machine Learning Systems Vol.21",
+      "score": 0.6628,
+      "content_score": 0.6432,
+      "collaborative_score": 1.0,
+      "profile_score": 0.0,
+      "difficulty_score": 0.5,
+      "popularity_score": 0.7839,
+      "diversity_penalty": 0.3333,
+      "difficulty": "intermediate",
+      "categories": [
+        "data_science",
+        "business"
+      ],
+      "reasons": [
+        "内容主题与查询关键词相似",
+        "协同过滤发现相似用户/相似图书偏好",
+        "评分和评论热度较高",
+        "所属主题：data_science，平均评分 4.03，评论数 40"
+      ]
+    },
+    {
+      "book_id": "B01248",
+      "title": "Classic Modern Literature Essentials Vol.85",
+      "score": 0.5411,
+      "content_score": 0.1257,
+      "collaborative_score": 1.0,
+      "profile_score": 0.125,
+      "difficulty_score": 1.0,
+      "popula
+
+Saved markdown to outputs/example_result.md

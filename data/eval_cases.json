@@ -1,0 +1,1802 @@
+[
+  {
+    "user_id": "U0472",
+    "query": "recommend business books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B00409",
+      "B01385",
+      "B01423",
+      "B00691",
+      "B00494",
+      "B01986",
+      "B00102",
+      "B02220",
+      "B00313",
+      "B00998",
+      "B01896"
+    ]
+  },
+  {
+    "user_id": "U0441",
+    "query": "recommend science books at intermediate level",
+    "relevant_book_ids": [
+      "B02019",
+      "B00124",
+      "B01208",
+      "B01640",
+      "B01073",
+      "B00304",
+      "B02220",
+      "B00807",
+      "B02089",
+      "B00913",
+      "B01142",
+      "B00204"
+    ]
+  },
+  {
+    "user_id": "U0317",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102"
+    ]
+  },
+  {
+    "user_id": "U0406",
+    "query": "recommend data science books at intermediate level",
+    "relevant_book_ids": [
+      "B00801",
+      "B02343",
+      "B00833",
+      "B00827",
+      "B01973",
+      "B00807",
+      "B02140",
+      "B00137",
+      "B01038",
+      "B00312",
+      "B01607",
+      "B02187"
+    ]
+  },
+  {
+    "user_id": "U0215",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01444",
+      "B01854",
+      "B00827",
+      "B02259",
+      "B00938",
+      "B02140",
+      "B00611"
+    ]
+  },
+  {
+    "user_id": "U0313",
+    "query": "recommend art books at advanced level",
+    "relevant_book_ids": [
+      "B00180",
+      "B00020",
+      "B00377",
+      "B00073",
+      "B00370",
+      "B00193",
+      "B02149",
+      "B01586",
+      "B02312",
+      "B01113",
+      "B01119",
+      "B00286"
+    ]
+  },
+  {
+    "user_id": "U0567",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01169",
+      "B01805"
+    ]
+  },
+  {
+    "user_id": "U0676",
+    "query": "recommend science books at advanced level",
+    "relevant_book_ids": [
+      "B00693",
+      "B00907",
+      "B00073",
+      "B00215",
+      "B02045",
+      "B01288",
+      "B00259",
+      "B01044",
+      "B01101",
+      "B01644",
+      "B02207",
+      "B02015"
+    ]
+  },
+  {
+    "user_id": "U0151",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01444",
+      "B01854",
+      "B00827",
+      "B00938",
+      "B02140",
+      "B00611",
+      "B01846"
+    ]
+  },
+  {
+    "user_id": "U0595",
+    "query": "recommend business books at beginner level",
+    "relevant_book_ids": [
+      "B00898",
+      "B00402",
+      "B02298",
+      "B02005",
+      "B00439",
+      "B01042",
+      "B00675",
+      "B00474",
+      "B02150",
+      "B01438",
+      "B00730",
+      "B01127"
+    ]
+  },
+  {
+    "user_id": "U0221",
+    "query": "recommend history books at advanced level",
+    "relevant_book_ids": [
+      "B01712",
+      "B00903",
+      "B00020",
+      "B00370",
+      "B01531",
+      "B02174",
+      "B01101",
+      "B00013",
+      "B00123",
+      "B00587",
+      "B00286",
+      "B00388"
+    ]
+  },
+  {
+    "user_id": "U0294",
+    "query": "recommend computer science books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01698",
+      "B00911",
+      "B01131",
+      "B02225",
+      "B01776",
+      "B00374",
+      "B00684",
+      "B01439",
+      "B00351",
+      "B01805",
+      "B01386"
+    ]
+  },
+  {
+    "user_id": "U0071",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102"
+    ]
+  },
+  {
+    "user_id": "U0324",
+    "query": "recommend business books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B00409",
+      "B01385",
+      "B01423",
+      "B00691",
+      "B00494",
+      "B01986",
+      "B00102",
+      "B02220",
+      "B00313",
+      "B00998",
+      "B01144"
+    ]
+  },
+  {
+    "user_id": "U0396",
+    "query": "recommend computer science books at advanced level",
+    "relevant_book_ids": [
+      "B01768",
+      "B01532",
+      "B01256",
+      "B01460",
+      "B01013",
+      "B00454",
+      "B00265",
+      "B00171",
+      "B02375",
+      "B01254",
+      "B00812",
+      "B00075"
+    ]
+  },
+  {
+    "user_id": "U0307",
+    "query": "recommend computer science books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01698",
+      "B00911",
+      "B01131",
+      "B02225",
+      "B01776",
+      "B00374",
+      "B00684",
+      "B01439",
+      "B00351",
+      "B01805",
+      "B01386"
+    ]
+  },
+  {
+    "user_id": "U0298",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01743",
+      "B01169"
+    ]
+  },
+  {
+    "user_id": "U0656",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944"
+    ]
+  },
+  {
+    "user_id": "U0791",
+    "query": "recommend history books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B01060",
+      "B00402",
+      "B01810",
+      "B00648",
+      "B00586",
+      "B00707",
+      "B01272",
+      "B00675",
+      "B01301",
+      "B00374",
+      "B01326"
+    ]
+  },
+  {
+    "user_id": "U0619",
+    "query": "recommend computer science books at intermediate level",
+    "relevant_book_ids": [
+      "B00124",
+      "B01606",
+      "B02166",
+      "B00984",
+      "B01701",
+      "B00494",
+      "B01986",
+      "B00137",
+      "B01896",
+      "B01144",
+      "B00362",
+      "B01956"
+    ]
+  },
+  {
+    "user_id": "U0662",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01854",
+      "B00827",
+      "B02259",
+      "B00938",
+      "B02140",
+      "B00611",
+      "B01846"
+    ]
+  },
+  {
+    "user_id": "U0720",
+    "query": "recommend computer science books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01698",
+      "B00911",
+      "B01131",
+      "B02225",
+      "B00374",
+      "B00684",
+      "B01439",
+      "B00351",
+      "B01805",
+      "B01386",
+      "B01975"
+    ]
+  },
+  {
+    "user_id": "U0096",
+    "query": "recommend psychology books at intermediate level",
+    "relevant_book_ids": [
+      "B02286",
+      "B00067",
+      "B02287",
+      "B00755",
+      "B00304",
+      "B00978",
+      "B00478",
+      "B01142",
+      "B02222",
+      "B01708",
+      "B01811",
+      "B01046"
+    ]
+  },
+  {
+    "user_id": "U0046",
+    "query": "recommend literature books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01060",
+      "B01157",
+      "B01788",
+      "B01810",
+      "B00474",
+      "B01301",
+      "B00757",
+      "B02132",
+      "B00796",
+      "B01980",
+      "B00805"
+    ]
+  },
+  {
+    "user_id": "U0205",
+    "query": "recommend computer science books at intermediate level",
+    "relevant_book_ids": [
+      "B00124",
+      "B01606",
+      "B02166",
+      "B00984",
+      "B01701",
+      "B00494",
+      "B01986",
+      "B00137",
+      "B01896",
+      "B01144",
+      "B02222",
+      "B00362"
+    ]
+  },
+  {
+    "user_id": "U0339",
+    "query": "recommend history books at advanced level",
+    "relevant_book_ids": [
+      "B01712",
+      "B00903",
+      "B00020",
+      "B00370",
+      "B01531",
+      "B02174",
+      "B01101",
+      "B00013",
+      "B00123",
+      "B00587",
+      "B00286",
+      "B00388"
+    ]
+  },
+  {
+    "user_id": "U0114",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01444",
+      "B01854",
+      "B00827",
+      "B02259",
+      "B00938",
+      "B02140",
+      "B00611"
+    ]
+  },
+  {
+    "user_id": "U0702",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01444",
+      "B01854",
+      "B00827",
+      "B02259",
+      "B00938",
+      "B02140",
+      "B00611"
+    ]
+  },
+  {
+    "user_id": "U0682",
+    "query": "recommend science books at advanced level",
+    "relevant_book_ids": [
+      "B00693",
+      "B00907",
+      "B00073",
+      "B00215",
+      "B02045",
+      "B01288",
+      "B00259",
+      "B01044",
+      "B01101",
+      "B01644",
+      "B01739",
+      "B02207"
+    ]
+  },
+  {
+    "user_id": "U0382",
+    "query": "recommend literature books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01060",
+      "B01157",
+      "B01788",
+      "B01810",
+      "B00474",
+      "B01301",
+      "B00757",
+      "B02132",
+      "B00796",
+      "B01980",
+      "B00805"
+    ]
+  },
+  {
+    "user_id": "U0073",
+    "query": "recommend history books at advanced level",
+    "relevant_book_ids": [
+      "B01712",
+      "B00903",
+      "B00020",
+      "B00370",
+      "B01531",
+      "B02174",
+      "B01101",
+      "B00013",
+      "B00123",
+      "B00587",
+      "B00286",
+      "B00388"
+    ]
+  },
+  {
+    "user_id": "U0378",
+    "query": "recommend science books at beginner level",
+    "relevant_book_ids": [
+      "B02346",
+      "B02005",
+      "B01157",
+      "B00911",
+      "B01416",
+      "B00399",
+      "B01466",
+      "B00730",
+      "B01326",
+      "B01743",
+      "B00805",
+      "B01577"
+    ]
+  },
+  {
+    "user_id": "U0580",
+    "query": "recommend data science books at intermediate level",
+    "relevant_book_ids": [
+      "B00801",
+      "B02343",
+      "B00833",
+      "B00827",
+      "B01973",
+      "B00807",
+      "B02140",
+      "B00137",
+      "B01038",
+      "B00312",
+      "B01607",
+      "B02187"
+    ]
+  },
+  {
+    "user_id": "U0719",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01743",
+      "B01169"
+    ]
+  },
+  {
+    "user_id": "U0196",
+    "query": "recommend science books at intermediate level",
+    "relevant_book_ids": [
+      "B02019",
+      "B00124",
+      "B01208",
+      "B01640",
+      "B01073",
+      "B00304",
+      "B02220",
+      "B00807",
+      "B02089",
+      "B00913",
+      "B01142",
+      "B00204"
+    ]
+  },
+  {
+    "user_id": "U0784",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102"
+    ]
+  },
+  {
+    "user_id": "U0776",
+    "query": "recommend psychology books at beginner level",
+    "relevant_book_ids": [
+      "B01476",
+      "B00439",
+      "B01265",
+      "B00208",
+      "B01904",
+      "B00859",
+      "B00678",
+      "B01688",
+      "B01975",
+      "B02317",
+      "B00499",
+      "B00227"
+    ]
+  },
+  {
+    "user_id": "U0335",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102",
+      "B00998"
+    ]
+  },
+  {
+    "user_id": "U0074",
+    "query": "recommend history books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B01060",
+      "B00402",
+      "B01810",
+      "B00648",
+      "B00586",
+      "B00707",
+      "B01272",
+      "B00675",
+      "B01301",
+      "B00374",
+      "B01326"
+    ]
+  },
+  {
+    "user_id": "U0379",
+    "query": "recommend computer science books at intermediate level",
+    "relevant_book_ids": [
+      "B00124",
+      "B01606",
+      "B02166",
+      "B00984",
+      "B01701",
+      "B00494",
+      "B01986",
+      "B00137",
+      "B01896",
+      "B01144",
+      "B02222",
+      "B00362"
+    ]
+  },
+  {
+    "user_id": "U0735",
+    "query": "recommend psychology books at intermediate level",
+    "relevant_book_ids": [
+      "B02286",
+      "B00067",
+      "B02287",
+      "B00755",
+      "B00304",
+      "B00978",
+      "B00478",
+      "B01142",
+      "B01708",
+      "B01811",
+      "B01046",
+      "B00105"
+    ]
+  },
+  {
+    "user_id": "U0374",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01743",
+      "B01169"
+    ]
+  },
+  {
+    "user_id": "U0726",
+    "query": "recommend computer science books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01698",
+      "B00911",
+      "B01131",
+      "B02225",
+      "B01776",
+      "B00684",
+      "B01439",
+      "B00351",
+      "B01805",
+      "B01386",
+      "B01975"
+    ]
+  },
+  {
+    "user_id": "U0575",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01743",
+      "B01169"
+    ]
+  },
+  {
+    "user_id": "U0051",
+    "query": "recommend science books at beginner level",
+    "relevant_book_ids": [
+      "B02346",
+      "B02005",
+      "B01157",
+      "B00911",
+      "B01416",
+      "B00399",
+      "B01466",
+      "B01326",
+      "B01743",
+      "B00805",
+      "B01577",
+      "B00155"
+    ]
+  },
+  {
+    "user_id": "U0348",
+    "query": "recommend history books at advanced level",
+    "relevant_book_ids": [
+      "B01712",
+      "B00903",
+      "B00020",
+      "B00370",
+      "B01531",
+      "B02174",
+      "B01101",
+      "B00013",
+      "B00123",
+      "B00587",
+      "B00286",
+      "B00388"
+    ]
+  },
+  {
+    "user_id": "U0751",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944"
+    ]
+  },
+  {
+    "user_id": "U0774",
+    "query": "recommend art books at advanced level",
+    "relevant_book_ids": [
+      "B00180",
+      "B00020",
+      "B00377",
+      "B00073",
+      "B00370",
+      "B00193",
+      "B02149",
+      "B01586",
+      "B02312",
+      "B01113",
+      "B01119",
+      "B00286"
+    ]
+  },
+  {
+    "user_id": "U0184",
+    "query": "recommend computer science books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01698",
+      "B01131",
+      "B02225",
+      "B01776",
+      "B00374",
+      "B00684",
+      "B01439",
+      "B00351",
+      "B01805",
+      "B01386",
+      "B01975"
+    ]
+  },
+  {
+    "user_id": "U0164",
+    "query": "recommend computer science books at intermediate level",
+    "relevant_book_ids": [
+      "B00124",
+      "B01606",
+      "B02166",
+      "B00984",
+      "B01701",
+      "B00494",
+      "B01986",
+      "B00137",
+      "B01896",
+      "B01144",
+      "B02222",
+      "B00362"
+    ]
+  },
+  {
+    "user_id": "U0554",
+    "query": "recommend literature books at advanced level",
+    "relevant_book_ids": [
+      "B00341",
+      "B00338",
+      "B02349",
+      "B00265",
+      "B00168",
+      "B00377",
+      "B00646",
+      "B02045",
+      "B00353",
+      "B01254",
+      "B01898",
+      "B00013"
+    ]
+  },
+  {
+    "user_id": "U0453",
+    "query": "recommend computer science books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01698",
+      "B00911",
+      "B01131",
+      "B02225",
+      "B01776",
+      "B00374",
+      "B00684",
+      "B01439",
+      "B00351",
+      "B01805",
+      "B01386"
+    ]
+  },
+  {
+    "user_id": "U0228",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102"
+    ]
+  },
+  {
+    "user_id": "U0131",
+    "query": "recommend psychology books at advanced level",
+    "relevant_book_ids": [
+      "B01256",
+      "B01218",
+      "B01175",
+      "B01209",
+      "B00259",
+      "B00075",
+      "B01478",
+      "B01739",
+      "B02015",
+      "B01119",
+      "B00895",
+      "B01814"
+    ]
+  },
+  {
+    "user_id": "U0574",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944",
+      "B00272"
+    ]
+  },
+  {
+    "user_id": "U0395",
+    "query": "recommend data science books at intermediate level",
+    "relevant_book_ids": [
+      "B00801",
+      "B02343",
+      "B00833",
+      "B00827",
+      "B01973",
+      "B00807",
+      "B02140",
+      "B00137",
+      "B01038",
+      "B00312",
+      "B01607",
+      "B02187"
+    ]
+  },
+  {
+    "user_id": "U0112",
+    "query": "recommend science books at intermediate level",
+    "relevant_book_ids": [
+      "B02019",
+      "B00124",
+      "B01208",
+      "B01640",
+      "B01073",
+      "B00304",
+      "B02220",
+      "B00807",
+      "B02089",
+      "B00913",
+      "B01142",
+      "B00204"
+    ]
+  },
+  {
+    "user_id": "U0303",
+    "query": "recommend science books at intermediate level",
+    "relevant_book_ids": [
+      "B02019",
+      "B00124",
+      "B01208",
+      "B01640",
+      "B01073",
+      "B00304",
+      "B02220",
+      "B00807",
+      "B02089",
+      "B00913",
+      "B01142",
+      "B00204"
+    ]
+  },
+  {
+    "user_id": "U0598",
+    "query": "recommend science books at advanced level",
+    "relevant_book_ids": [
+      "B00693",
+      "B00907",
+      "B00073",
+      "B00215",
+      "B02045",
+      "B01288",
+      "B00259",
+      "B01044",
+      "B01101",
+      "B01644",
+      "B01739",
+      "B02207"
+    ]
+  },
+  {
+    "user_id": "U0218",
+    "query": "recommend science books at advanced level",
+    "relevant_book_ids": [
+      "B00693",
+      "B00907",
+      "B00073",
+      "B00215",
+      "B02045",
+      "B01288",
+      "B00259",
+      "B01044",
+      "B01101",
+      "B01644",
+      "B01739",
+      "B02207"
+    ]
+  },
+  {
+    "user_id": "U0129",
+    "query": "recommend literature books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01060",
+      "B01157",
+      "B01788",
+      "B01810",
+      "B00474",
+      "B00757",
+      "B02132",
+      "B00796",
+      "B01980",
+      "B00351",
+      "B01958"
+    ]
+  },
+  {
+    "user_id": "U0744",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944",
+      "B00272"
+    ]
+  },
+  {
+    "user_id": "U0591",
+    "query": "recommend business books at advanced level",
+    "relevant_book_ids": [
+      "B00693",
+      "B01768",
+      "B01175",
+      "B01148",
+      "B00454",
+      "B00353",
+      "B01898",
+      "B02392",
+      "B01044",
+      "B01167",
+      "B00123",
+      "B01268"
+    ]
+  },
+  {
+    "user_id": "U0495",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102"
+    ]
+  },
+  {
+    "user_id": "U0101",
+    "query": "recommend psychology books at beginner level",
+    "relevant_book_ids": [
+      "B01476",
+      "B00439",
+      "B01265",
+      "B00208",
+      "B01904",
+      "B00859",
+      "B00678",
+      "B01688",
+      "B01975",
+      "B02317",
+      "B00499",
+      "B00227"
+    ]
+  },
+  {
+    "user_id": "U0258",
+    "query": "recommend computer science books at intermediate level",
+    "relevant_book_ids": [
+      "B00124",
+      "B01606",
+      "B02166",
+      "B00984",
+      "B01701",
+      "B00494",
+      "B01986",
+      "B00137",
+      "B01896",
+      "B01144",
+      "B02222",
+      "B00362"
+    ]
+  },
+  {
+    "user_id": "U0456",
+    "query": "recommend psychology books at intermediate level",
+    "relevant_book_ids": [
+      "B02286",
+      "B00067",
+      "B02287",
+      "B00755",
+      "B00304",
+      "B00978",
+      "B00478",
+      "B01142",
+      "B02222",
+      "B01708",
+      "B01811",
+      "B01046"
+    ]
+  },
+  {
+    "user_id": "U0137",
+    "query": "recommend computer science books at advanced level",
+    "relevant_book_ids": [
+      "B01768",
+      "B01532",
+      "B01256",
+      "B01460",
+      "B01013",
+      "B00454",
+      "B00265",
+      "B00171",
+      "B02375",
+      "B01254",
+      "B00812",
+      "B00075"
+    ]
+  },
+  {
+    "user_id": "U0312",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01743",
+      "B01169"
+    ]
+  },
+  {
+    "user_id": "U0488",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944"
+    ]
+  },
+  {
+    "user_id": "U0593",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102"
+    ]
+  },
+  {
+    "user_id": "U0360",
+    "query": "recommend science books at intermediate level",
+    "relevant_book_ids": [
+      "B02019",
+      "B00124",
+      "B01208",
+      "B01640",
+      "B01073",
+      "B00304",
+      "B02220",
+      "B00807",
+      "B02089",
+      "B00913",
+      "B01142",
+      "B00204"
+    ]
+  },
+  {
+    "user_id": "U0417",
+    "query": "recommend history books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B01060",
+      "B00402",
+      "B01810",
+      "B00648",
+      "B00586",
+      "B00707",
+      "B01272",
+      "B00675",
+      "B01301",
+      "B00374",
+      "B01326"
+    ]
+  },
+  {
+    "user_id": "U0052",
+    "query": "recommend psychology books at beginner level",
+    "relevant_book_ids": [
+      "B01476",
+      "B01265",
+      "B00208",
+      "B01904",
+      "B00859",
+      "B00678",
+      "B01688",
+      "B01975",
+      "B02317",
+      "B00499",
+      "B00227",
+      "B00266"
+    ]
+  },
+  {
+    "user_id": "U0447",
+    "query": "recommend literature books at intermediate level",
+    "relevant_book_ids": [
+      "B00059",
+      "B01407",
+      "B00409",
+      "B01385",
+      "B00293",
+      "B02229",
+      "B00667",
+      "B01444",
+      "B00833",
+      "B00978",
+      "B01973",
+      "B00102"
+    ]
+  },
+  {
+    "user_id": "U0489",
+    "query": "recommend art books at advanced level",
+    "relevant_book_ids": [
+      "B00180",
+      "B00020",
+      "B00377",
+      "B00073",
+      "B00370",
+      "B00193",
+      "B02149",
+      "B01586",
+      "B01113",
+      "B01119",
+      "B00286",
+      "B01115"
+    ]
+  },
+  {
+    "user_id": "U0155",
+    "query": "recommend computer science books at intermediate level",
+    "relevant_book_ids": [
+      "B00124",
+      "B01606",
+      "B02166",
+      "B00984",
+      "B01701",
+      "B00494",
+      "B01986",
+      "B00137",
+      "B01896",
+      "B01144",
+      "B02222",
+      "B00362"
+    ]
+  },
+  {
+    "user_id": "U0245",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944",
+      "B00272"
+    ]
+  },
+  {
+    "user_id": "U0109",
+    "query": "recommend psychology books at intermediate level",
+    "relevant_book_ids": [
+      "B02286",
+      "B00067",
+      "B02287",
+      "B00755",
+      "B00304",
+      "B00478",
+      "B01142",
+      "B02222",
+      "B01708",
+      "B01811",
+      "B01046",
+      "B00105"
+    ]
+  },
+  {
+    "user_id": "U0738",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944",
+      "B00272"
+    ]
+  },
+  {
+    "user_id": "U0264",
+    "query": "recommend literature books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B01060",
+      "B01157",
+      "B01788",
+      "B01810",
+      "B00474",
+      "B01301",
+      "B00757",
+      "B02132",
+      "B00796",
+      "B01980",
+      "B00805"
+    ]
+  },
+  {
+    "user_id": "U0545",
+    "query": "recommend science books at advanced level",
+    "relevant_book_ids": [
+      "B00693",
+      "B00907",
+      "B00073",
+      "B00215",
+      "B02045",
+      "B01288",
+      "B00259",
+      "B01044",
+      "B01101",
+      "B01644",
+      "B01739",
+      "B02207"
+    ]
+  },
+  {
+    "user_id": "U0737",
+    "query": "recommend business books at beginner level",
+    "relevant_book_ids": [
+      "B00898",
+      "B00402",
+      "B02298",
+      "B02005",
+      "B00439",
+      "B01042",
+      "B00675",
+      "B00474",
+      "B02150",
+      "B01438",
+      "B00730",
+      "B01127"
+    ]
+  },
+  {
+    "user_id": "U0464",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B00944",
+      "B00272"
+    ]
+  },
+  {
+    "user_id": "U0177",
+    "query": "recommend psychology books at beginner level",
+    "relevant_book_ids": [
+      "B01476",
+      "B00439",
+      "B01265",
+      "B00208",
+      "B01904",
+      "B00859",
+      "B00678",
+      "B01688",
+      "B01975",
+      "B02317",
+      "B00499",
+      "B00227"
+    ]
+  },
+  {
+    "user_id": "U0704",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01444",
+      "B01854",
+      "B00827",
+      "B02259",
+      "B00938",
+      "B02140",
+      "B00611"
+    ]
+  },
+  {
+    "user_id": "U0256",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01444",
+      "B01854",
+      "B00827",
+      "B02259",
+      "B00938",
+      "B02140",
+      "B00611"
+    ]
+  },
+  {
+    "user_id": "U0320",
+    "query": "recommend computer science books at advanced level",
+    "relevant_book_ids": [
+      "B01768",
+      "B01532",
+      "B01256",
+      "B01013",
+      "B00454",
+      "B00265",
+      "B00171",
+      "B02375",
+      "B01254",
+      "B00812",
+      "B00075",
+      "B00099"
+    ]
+  },
+  {
+    "user_id": "U0124",
+    "query": "recommend computer science books at beginner level",
+    "relevant_book_ids": [
+      "B02272",
+      "B00911",
+      "B01131",
+      "B02225",
+      "B01776",
+      "B00374",
+      "B00684",
+      "B01439",
+      "B00351",
+      "B01805",
+      "B01386",
+      "B01975"
+    ]
+  },
+  {
+    "user_id": "U0494",
+    "query": "recommend history books at advanced level",
+    "relevant_book_ids": [
+      "B01712",
+      "B00903",
+      "B00020",
+      "B00370",
+      "B01531",
+      "B02174",
+      "B01101",
+      "B00013",
+      "B00123",
+      "B00587",
+      "B00286",
+      "B00388"
+    ]
+  },
+  {
+    "user_id": "U0412",
+    "query": "recommend computer science books at advanced level",
+    "relevant_book_ids": [
+      "B01768",
+      "B01532",
+      "B01256",
+      "B01460",
+      "B01013",
+      "B00265",
+      "B00171",
+      "B02375",
+      "B01254",
+      "B00812",
+      "B00075",
+      "B00099"
+    ]
+  },
+  {
+    "user_id": "U0219",
+    "query": "recommend data science books at intermediate level",
+    "relevant_book_ids": [
+      "B00801",
+      "B02343",
+      "B00833",
+      "B00827",
+      "B00807",
+      "B02140",
+      "B00137",
+      "B01038",
+      "B00312",
+      "B01607",
+      "B02187",
+      "B01399"
+    ]
+  },
+  {
+    "user_id": "U0189",
+    "query": "recommend history books at intermediate level",
+    "relevant_book_ids": [
+      "B01407",
+      "B02286",
+      "B01355",
+      "B00067",
+      "B02287",
+      "B01444",
+      "B00827",
+      "B02259",
+      "B00938",
+      "B02140",
+      "B00611",
+      "B01846"
+    ]
+  },
+  {
+    "user_id": "U0069",
+    "query": "recommend data science books at advanced level",
+    "relevant_book_ids": [
+      "B01218",
+      "B01460",
+      "B01013",
+      "B00546",
+      "B00171",
+      "B02001",
+      "B00815",
+      "B01288",
+      "B02392",
+      "B00812",
+      "B01478",
+      "B00099"
+    ]
+  },
+  {
+    "user_id": "U0570",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01743",
+      "B01169"
+    ]
+  },
+  {
+    "user_id": "U0422",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944"
+    ]
+  },
+  {
+    "user_id": "U0126",
+    "query": "recommend art books at beginner level",
+    "relevant_book_ids": [
+      "B00301",
+      "B00898",
+      "B01788",
+      "B00648",
+      "B01506",
+      "B01416",
+      "B02150",
+      "B00296",
+      "B01438",
+      "B00757",
+      "B01743",
+      "B01169"
+    ]
+  },
+  {
+    "user_id": "U0672",
+    "query": "recommend data science books at advanced level",
+    "relevant_book_ids": [
+      "B01218",
+      "B01460",
+      "B01013",
+      "B00546",
+      "B00171",
+      "B02001",
+      "B00815",
+      "B01288",
+      "B02392",
+      "B00812",
+      "B01478",
+      "B00099"
+    ]
+  },
+  {
+    "user_id": "U0341",
+    "query": "recommend psychology books at advanced level",
+    "relevant_book_ids": [
+      "B01256",
+      "B01218",
+      "B01175",
+      "B01209",
+      "B00815",
+      "B00259",
+      "B00075",
+      "B01478",
+      "B01739",
+      "B02015",
+      "B01119",
+      "B00895"
+    ]
+  },
+  {
+    "user_id": "U0532",
+    "query": "recommend art books at intermediate level",
+    "relevant_book_ids": [
+      "B01208",
+      "B01854",
+      "B00478",
+      "B00611",
+      "B00484",
+      "B01876",
+      "B02187",
+      "B01811",
+      "B02033",
+      "B00557",
+      "B01969",
+      "B00944"
+    ]
+  }
+]
